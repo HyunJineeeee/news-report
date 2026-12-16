@@ -2,8 +2,8 @@ name: Daily News CSV
 
 on:
   schedule:
-    # 매일 한국 시간 오전 08:30 실행 (UTC 23:30)
-    - cron: "30 23 * * *"
+    # GitHub 예약 지연을 감안해 한국 시간 오전 05:17 실행 (UTC 20:17)
+    - cron: "17 20 * * *"
   workflow_dispatch: {}
 
 permissions:
